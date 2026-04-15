@@ -1,7 +1,5 @@
 # apihub
 
-源码仓库：[https://github.com/SolaTyolo/apihub](https://github.com/SolaTyolo/apihub)（Go 模块路径：`github.com/SolaTyolo/apihub`）。
-
 用 Go 实现的 **API Hub**：统一入口、声明式流水线编排、OpenAPI 导入生成连接器与占位路由；存储层通过 **GORM** 支持 SQLite / PostgreSQL / MySQL。流水线中的 `transformCel` / `outputCel` 字段当前由 **[expr-lang](https://github.com/expr-lang/expr)** 求值（与字段名保持兼容，后续可换 CEL 等实现）。
 
 ## 功能概览
@@ -192,4 +190,4 @@ pkg/dsl/           # DSL 类型与校验
 
 ## 许可证
 
-若仓库未包含 LICENSE 文件，请由项目所有者补充。
+本项目以 [MIT License](LICENSE) 发布。
